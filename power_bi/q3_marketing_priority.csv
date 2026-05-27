@@ -1,0 +1,9 @@
+priority_rank,segment,customer_count,avg_customer_value,total_revenue,recommended_strategy,estimated_revenue_impact
+1,Promising New Customers,14644,303.06,4438062.24,Repeat Purchase Campaign,887612.45
+2,Lost High-Value,13993,309.33,4328464.53,Win-Back Campaign,346277.16
+3,At Risk Loyal,1029,293.65,302163.93,Urgent Retention,60432.79
+4,Champions,124,560.76,69534.6,VIP Retention,55627.68
+5,Loyal Customers,1735,299.04,518835.59,Loyalty Building,259417.8
+6,Need Attention,18377,152.02,2793670.05,Re-Engagement Test,279367.01
+7,New Customers,22113,73.07,1615907.28,Onboarding Sequence,161590.73
+8,Lost,22974,72.8,1672498.79,Do Not Invest,33449.98
