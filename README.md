@@ -180,4 +180,3 @@ The dashboard turns this analysis into a decision tool: leadership can see where
 - LinkedIn: [nishitajangra](https://www.linkedin.com/in/nishitajangra/)
 - GitHub: [nishitajangra](https://github.com/nishitajangra)
 
-*This project was built as a portfolio piece to demonstrate end-to-end analytics: SQL querying, Python validation, RFM segmentation, dashboard design, and business insight generation.*
