@@ -1,6 +1,7 @@
 # Olist E-Commerce — RFM Customer Segmentation Analysis
 
 *An end-to-end RFM customer segmentation project analyzing 99,441 orders from a Brazilian e-commerce platform, using SQL, Python, and Power BI.*
+![Executive Summary](dashboard_screenshots/page1_executive_overview.png)
 
 ---
 
@@ -12,6 +13,7 @@
 - [Tools & Tech](#tools--tech)
 - [Project Structure](#project-structure)
 - [Methods](#methods)
+- [Key Analytical Decisions](#key-analytical-decisions)
 - [Key Insights](#key-insights)
 - [Dashboard Overview](#dashboard-overview)
 - [Results & Conclusion](#results--conclusion)
@@ -119,13 +121,41 @@ Numbers were cross-checked across all three tools to confirm accuracy (total rev
 
 ---
 
+## Key Analytical Decisions
+
+- Reference date set to the last order date (Oct 17, 2018), not the
+  current date. Using today would mark every customer as churned and
+  make recency meaningless.
+
+- Frequency scored with manual thresholds, not quintiles. 97% of
+  customers ordered exactly once, so NTILE(5) would have crushed almost
+  everyone into one bin. Manual cutoffs (1, 2, 3, 4+) preserve the small
+  but important repeat-buyer signal.
+
+- Cancelled and unavailable orders excluded from RFM. These do not
+  represent real purchase behavior and would inflate frequency.
+
+- Reviews table excluded. Review scores measure satisfaction, not
+  purchase behavior, which is what RFM models. Flagged as a future
+  satisfaction-vs-segment analysis instead.
+
+- 8 segments, not the standard 11. Several standard segments had near-zero
+  customers in this dataset. Merging them improved readability without
+  losing signal.
+
+- Categories with fewer than 200 customers excluded from Q5. Smaller
+  groups produced repeat-buyer rates based on a handful of customers,
+  which is statistically meaningless.
+
+---
+
 ## Key Insights
 
-- **Revenue is concentrated:** Two segments — Promising New Customers and Lost High-Value — generate ~55% of total revenue (R$8.6M of R$15.74M).
+- **Revenue is concentrated:** Two segments — Promising New Customers and Lost High-Value — generate ~55% of total revenue (R$8.8M of R$15.74M).
 - **Half the revenue is at risk:** 47% of revenue (R$7.42M) sits in at-risk segments (Lost, Lost High-Value, At Risk Loyal, Need Attention).
 - **Churn is structural, not cosmetic:** 97% of customers purchase exactly once. This is a platform-wide problem, not a segment-specific one.
-- **Products don't fix it:** No product category exceeds a 7.23% repeat-buyer rate — the repeat-purchase problem is consistent across all categories.
-- **Marketing should be focused:** The top 3 ranked segments justify 80%+ of marketing spend; the Lost High-Value win-back campaign alone has an estimated R$3.46M revenue impact.
+- **Products don't fix it:** Even the strongest category reaches only a 10.7% repeat-buyer rate (home_appliances). The repeat-purchase problem is consistent across all categories.
+- **Marketing should be focused:** Promising New Customers carries the largest estimated revenue impact at R$888K (20% win-back rate on R$4.4M segment revenue), followed by Lost High-Value at R$346K (8% rate, reflecting harder win-back conversion).
 - **Geographic variation exists:** At-risk customer share ranges from ~25% to ~43% across states; São Paulo and Rio de Janeiro hold the largest absolute at-risk revenue.
 
 ---
@@ -180,3 +210,4 @@ The dashboard turns this analysis into a decision tool: leadership can see where
 - LinkedIn: [nishitajangra](https://www.linkedin.com/in/nishitajangra/)
 - GitHub: [nishitajangra](https://github.com/nishitajangra)
 
+*Full SQL, Python validation, and Power BI dashboard files are included in this repository*
