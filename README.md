@@ -105,9 +105,9 @@ olist_rfm_segmentation/
 
 Each customer was scored on three dimensions:
 
-- **Recency** — days since last purchase (relative to Oct 17, 2018)
-- **Frequency** — total number of orders
-- **Monetary** — total spend in R$
+- **Recency** - days since last purchase (relative to Oct 17, 2018)
+- **Frequency** - total number of orders
+- **Monetary** - total spend in R$
 
 Each dimension was scored 1–5, and customers were grouped into **8 segments** based on their score combinations: Champions, Loyal Customers, Promising New Customers, At Risk Loyal, Need Attention, New Customers, Lost, and Lost High-Value.
 
@@ -151,7 +151,7 @@ Numbers were cross-checked across all three tools to confirm accuracy (total rev
 
 ## Key Insights
 
-- **Revenue is concentrated:** Two segments — Promising New Customers and Lost High-Value — generate ~55% of total revenue (R$8.8M of R$15.74M).
+- **Revenue is concentrated:** Two segments — Promising New Customers and Lost High-Value - generate ~55% of total revenue (R$8.6M of R$15.74M).
 - **Half the revenue is at risk:** 47% of revenue (R$7.42M) sits in at-risk segments (Lost, Lost High-Value, At Risk Loyal, Need Attention).
 - **Churn is structural, not cosmetic:** 97% of customers purchase exactly once. This is a platform-wide problem, not a segment-specific one.
 - **Products don't fix it:** Even the strongest category reaches only a 10.7% repeat-buyer rate (home_appliances). The repeat-purchase problem is consistent across all categories.
@@ -186,7 +186,7 @@ The dashboard turns this analysis into a decision tool: leadership can see where
 
 ## Limitations
 
-- **No satisfaction data:** The analysis cannot explain *why* customers don't return — product quality, pricing, or delivery experience are unobserved.
+- **No satisfaction data:** The analysis cannot explain *why* customers don't return, product quality, pricing, or delivery experience are unobserved.
 - **Historical scope:** Data covers 2016–2018; current behavior may differ.
 - **Sampling filter:** Product categories with fewer than 200 unique customers were excluded to avoid misleading percentages.
 - **Currency:** All values are in Brazilian Real (R$); USD equivalents vary with exchange rates.
